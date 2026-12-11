@@ -36,35 +36,37 @@
 </div>
 <main class="wide">
 <h2>Tough puzzles. One candy world.</h2>
-<div class="games">
-<article class="game pink">
-<h3>Critter camp</h3>
-<p>Place one critter in every row, column and pen. Critters never touch, not even at the corners.</p>
-<img src="img/en-camp.png" width="360" height="803" loading="lazy" alt="A Critter camp board, with colored pens to fill">
-</article>
-<article class="game mint">
-<h3>Tilt</h3>
-<p>Tilt the whole board and every block slides until it hits something. Bring every critter home in as few tilts as you can.</p>
-<img src="img/en-tilt.png" width="360" height="803" loading="lazy" alt="A Tilt board, with two critters to slide home">
-</article>
-<article class="game sky">
-<h3>Light beams</h3>
-<p>Turn mirrors to bend colored lasers and wake each sleeping critter with the right color.</p>
-<img src="img/en-beams.png" width="360" height="803" loading="lazy" alt="A Light beams board, with lasers crossing the grid">
-</article>
-<article class="game orange">
-<h3>Burrows</h3>
-<p>Move critters between burrows until every family is home. Drag the top critter onto its own family or into an empty burrow, and use your one flip wisely.</p>
-</article>
-<article class="game grape">
-<h3>Huddles</h3>
-<p>Tap two or more critters of one color, side by side, to pop them. The rest fall and close the gaps. Turn the board and use paint critters to clear every last one.</p>
-</article>
-<article class="game sunshine">
-<h3>Peekaboo</h3>
-<p>Critters pop up one at a time; the card says what to tap back. Later rounds turn or flip the board, or keep the card face down until the end.</p>
-</article>
+<fieldset class="showcase">
+<legend class="sr">Pick a game</legend>
+<div class="show">
+<div class="side">
+<div class="chips">
+<label class="chip pink"><input class="pick" type="radio" name="game" id="pick-camp" aria-describedby="about-camp" checked>Critter camp</label>
+<label class="chip mint"><input class="pick" type="radio" name="game" id="pick-tilt" aria-describedby="about-tilt">Tilt</label>
+<label class="chip sky"><input class="pick" type="radio" name="game" id="pick-beams" aria-describedby="about-beams">Light beams</label>
+<label class="chip orange"><input class="pick" type="radio" name="game" id="pick-burrows" aria-describedby="about-burrows">Burrows</label>
+<label class="chip grape"><input class="pick" type="radio" name="game" id="pick-huddles" aria-describedby="about-huddles">Huddles</label>
+<label class="chip sunshine"><input class="pick" type="radio" name="game" id="pick-peekaboo" aria-describedby="about-peekaboo">Peekaboo</label>
 </div>
+<div class="says">
+<div class="say g-camp"><h3>Critter camp</h3><p id="about-camp">Place one critter in every row, column and pen. Critters never touch, not even at the corners.</p></div>
+<div class="say g-tilt"><h3>Tilt</h3><p id="about-tilt">Tilt the whole board and every block slides until it hits something. Bring every critter home in as few tilts as you can.</p></div>
+<div class="say g-beams"><h3>Light beams</h3><p id="about-beams">Turn mirrors to bend colored lasers and wake each sleeping critter with the right color.</p></div>
+<div class="say g-burrows"><h3>Burrows</h3><p id="about-burrows">Move critters between burrows until every family is home. Drag the top critter onto its own family or into an empty burrow, and use your one flip wisely.</p></div>
+<div class="say g-huddles"><h3>Huddles</h3><p id="about-huddles">Tap two or more critters of one color, side by side, to pop them. The rest fall and close the gaps. Turn the board and use paint critters to clear every last one.</p></div>
+<div class="say g-peekaboo"><h3>Peekaboo</h3><p id="about-peekaboo">Critters pop up one at a time; the card says what to tap back. Later rounds turn or flip the board, or keep the card face down until the end.</p></div>
+</div>
+</div>
+<div class="stage">
+<figure class="shot g-camp pink"><img src="img/en-camp.png" width="360" height="803" alt="A Critter camp board, with colored pens to fill"></figure>
+<figure class="shot g-tilt mint"><img src="img/en-tilt.png" width="360" height="803" alt="A Tilt board, with two critters to slide home"></figure>
+<figure class="shot g-beams sky"><img src="img/en-beams.png" width="360" height="803" alt="A Light beams board, with lasers crossing the grid"></figure>
+<figure class="shot g-burrows orange"><img src="img/en-burrows.png" width="360" height="803" alt="A Burrows board, with critter families to sort into their burrows"></figure>
+<figure class="shot g-huddles grape"><img src="img/en-huddles.png" width="360" height="803" alt="A Huddles board, packed with colored critters to pop"></figure>
+<figure class="shot g-peekaboo sunshine"><img src="img/en-peekaboo.png" width="360" height="803" alt="A Peekaboo board, with a critter peeking out of its hole"></figure>
+</div>
+</div>
+</fieldset>
 <div class="facts">
 <div class="fact"><strong>2,700 levels</strong><span>450 per game, in named chapters from gentle to fiendish.</span></div>
 <div class="fact"><strong>A daily challenge</strong><span>A new one every day, from a different game, with streaks and freezes.</span></div>

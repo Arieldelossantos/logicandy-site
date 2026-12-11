@@ -36,35 +36,37 @@
 </div>
 <main class="wide">
 <h2>Des casse-têtes corsés. Un monde acidulé.</h2>
-<div class="games">
-<article class="game pink">
-<h3>Camp des bestioles</h3>
-<p>Place une bestiole dans chaque ligne, colonne et enclos. Les bestioles ne se touchent jamais, pas même par les coins.</p>
-<img src="../img/fr-camp.png" width="360" height="803" loading="lazy" alt="Un plateau de Camp des bestioles, avec des enclos colorés à remplir">
-</article>
-<article class="game mint">
-<h3>Bascule</h3>
-<p>Incline le plateau et chaque bloc glisse jusqu’à heurter quelque chose. Ramène chaque bestiole chez elle en un minimum de bascules.</p>
-<img src="../img/fr-tilt.png" width="360" height="803" loading="lazy" alt="Un plateau de Bascule, avec deux bestioles à ramener chez elles">
-</article>
-<article class="game sky">
-<h3>Rayons lumineux</h3>
-<p>Tourne les miroirs pour dévier des lasers colorés et réveille chaque bestiole endormie avec la bonne couleur.</p>
-<img src="../img/fr-beams.png" width="360" height="803" loading="lazy" alt="Un plateau de Rayons lumineux, avec des lasers qui traversent la grille">
-</article>
-<article class="game orange">
-<h3>Terriers</h3>
-<p>Déplace les bestioles entre les terriers jusqu’à ce que chaque famille soit chez elle. Glisse la bestiole du dessus sur sa famille ou dans un terrier vide, et utilise bien ton unique retournement.</p>
-</article>
-<article class="game grape">
-<h3>Grappes</h3>
-<p>Touche deux bestioles ou plus d’une couleur, côte à côte, pour les faire éclater. Les autres tombent et comblent les trous. Tourne le plateau et utilise les bestioles à peinture jusqu’à la dernière.</p>
-</article>
-<article class="game sunshine">
-<h3>Coucou</h3>
-<p>Les bestioles sortent une par une ; la carte dit quoi toucher. Plus tard, le plateau tourne ou se retourne, ou la carte reste face cachée jusqu’à la fin.</p>
-</article>
+<fieldset class="showcase">
+<legend class="sr">Choisis un jeu</legend>
+<div class="show">
+<div class="side">
+<div class="chips">
+<label class="chip pink"><input class="pick" type="radio" name="game" id="pick-camp" aria-describedby="about-camp" checked>Camp des bestioles</label>
+<label class="chip mint"><input class="pick" type="radio" name="game" id="pick-tilt" aria-describedby="about-tilt">Bascule</label>
+<label class="chip sky"><input class="pick" type="radio" name="game" id="pick-beams" aria-describedby="about-beams">Rayons lumineux</label>
+<label class="chip orange"><input class="pick" type="radio" name="game" id="pick-burrows" aria-describedby="about-burrows">Terriers</label>
+<label class="chip grape"><input class="pick" type="radio" name="game" id="pick-huddles" aria-describedby="about-huddles">Grappes</label>
+<label class="chip sunshine"><input class="pick" type="radio" name="game" id="pick-peekaboo" aria-describedby="about-peekaboo">Coucou</label>
 </div>
+<div class="says">
+<div class="say g-camp"><h3>Camp des bestioles</h3><p id="about-camp">Place une bestiole dans chaque ligne, colonne et enclos. Les bestioles ne se touchent jamais, pas même par les coins.</p></div>
+<div class="say g-tilt"><h3>Bascule</h3><p id="about-tilt">Incline le plateau et chaque bloc glisse jusqu’à heurter quelque chose. Ramène chaque bestiole chez elle en un minimum de bascules.</p></div>
+<div class="say g-beams"><h3>Rayons lumineux</h3><p id="about-beams">Tourne les miroirs pour dévier des lasers colorés et réveille chaque bestiole endormie avec la bonne couleur.</p></div>
+<div class="say g-burrows"><h3>Terriers</h3><p id="about-burrows">Déplace les bestioles entre les terriers jusqu’à ce que chaque famille soit chez elle. Glisse la bestiole du dessus sur sa famille ou dans un terrier vide, et utilise bien ton unique retournement.</p></div>
+<div class="say g-huddles"><h3>Grappes</h3><p id="about-huddles">Touche deux bestioles ou plus d’une couleur, côte à côte, pour les faire éclater. Les autres tombent et comblent les trous. Tourne le plateau et utilise les bestioles à peinture jusqu’à la dernière.</p></div>
+<div class="say g-peekaboo"><h3>Coucou</h3><p id="about-peekaboo">Les bestioles sortent une par une ; la carte dit quoi toucher. Plus tard, le plateau tourne ou se retourne, ou la carte reste face cachée jusqu’à la fin.</p></div>
+</div>
+</div>
+<div class="stage">
+<figure class="shot g-camp pink"><img src="../img/fr-camp.png" width="360" height="803" alt="Un plateau de Camp des bestioles, avec des enclos colorés à remplir"></figure>
+<figure class="shot g-tilt mint"><img src="../img/fr-tilt.png" width="360" height="803" alt="Un plateau de Bascule, avec deux bestioles à ramener chez elles"></figure>
+<figure class="shot g-beams sky"><img src="../img/fr-beams.png" width="360" height="803" alt="Un plateau de Rayons lumineux, avec des lasers qui traversent la grille"></figure>
+<figure class="shot g-burrows orange"><img src="../img/fr-burrows.png" width="360" height="803" alt="Un plateau de Terriers, avec des familles de bestioles à ranger"></figure>
+<figure class="shot g-huddles grape"><img src="../img/fr-huddles.png" width="360" height="803" alt="Un plateau de Grappes, rempli de bestioles colorées à faire éclater"></figure>
+<figure class="shot g-peekaboo sunshine"><img src="../img/fr-peekaboo.png" width="360" height="803" alt="Un plateau de Coucou, avec une bestiole qui sort de son trou"></figure>
+</div>
+</div>
+</fieldset>
 <div class="facts">
 <div class="fact"><strong>2 700 niveaux</strong><span>450 par jeu, en chapitres nommés, du plus doux au plus diabolique.</span></div>
 <div class="fact"><strong>Un défi du jour</strong><span>Un nouveau chaque jour, d’un jeu différent, avec séries et gels.</span></div>

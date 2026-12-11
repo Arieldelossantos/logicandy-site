@@ -36,35 +36,37 @@
 </div>
 <main class="wide">
 <h2>Puzles difíciles. Un mundo de caramelo.</h2>
-<div class="games">
-<article class="game pink">
-<h3>Campamento de bichitos</h3>
-<p>Pon un bichito en cada fila, columna y corral. Los bichitos nunca se tocan, ni siquiera en las esquinas.</p>
-<img src="../img/es-camp.png" width="360" height="803" loading="lazy" alt="Un tablero de Campamento de bichitos, con corrales de colores por llenar">
-</article>
-<article class="game mint">
-<h3>Inclina</h3>
-<p>Inclina el tablero y cada bloque se desliza hasta chocar. Lleva a cada bichito a casa con las menos inclinaciones posibles.</p>
-<img src="../img/es-tilt.png" width="360" height="803" loading="lazy" alt="Un tablero de Inclina, con dos bichitos que llevar a casa">
-</article>
-<article class="game sky">
-<h3>Rayos de luz</h3>
-<p>Gira los espejos para desviar láseres de colores y despierta a cada bichito dormido con su color.</p>
-<img src="../img/es-beams.png" width="360" height="803" loading="lazy" alt="Un tablero de Rayos de luz, con láseres que cruzan la cuadrícula">
-</article>
-<article class="game orange">
-<h3>Madrigueras</h3>
-<p>Mueve bichitos entre madrigueras hasta que cada familia esté en casa. Arrastra al bichito de arriba a su familia o a una madriguera vacía, y usa bien tu única vuelta.</p>
-</article>
-<article class="game grape">
-<h3>Corrillos</h3>
-<p>Toca dos o más bichitos de un color, uno junto a otro, para reventarlos. Los demás caen y cierran los huecos. Gira el tablero y usa los bichitos de pintura hasta no dejar ni uno.</p>
-</article>
-<article class="game sunshine">
-<h3>Cucú</h3>
-<p>Los bichitos se asoman de uno en uno; la carta dice qué tocar. Más adelante el tablero gira o se voltea, o la carta queda boca abajo hasta el final.</p>
-</article>
+<fieldset class="showcase">
+<legend class="sr">Elige un juego</legend>
+<div class="show">
+<div class="side">
+<div class="chips">
+<label class="chip pink"><input class="pick" type="radio" name="game" id="pick-camp" aria-describedby="about-camp" checked>Campamento de bichitos</label>
+<label class="chip mint"><input class="pick" type="radio" name="game" id="pick-tilt" aria-describedby="about-tilt">Inclina</label>
+<label class="chip sky"><input class="pick" type="radio" name="game" id="pick-beams" aria-describedby="about-beams">Rayos de luz</label>
+<label class="chip orange"><input class="pick" type="radio" name="game" id="pick-burrows" aria-describedby="about-burrows">Madrigueras</label>
+<label class="chip grape"><input class="pick" type="radio" name="game" id="pick-huddles" aria-describedby="about-huddles">Corrillos</label>
+<label class="chip sunshine"><input class="pick" type="radio" name="game" id="pick-peekaboo" aria-describedby="about-peekaboo">Cucú</label>
 </div>
+<div class="says">
+<div class="say g-camp"><h3>Campamento de bichitos</h3><p id="about-camp">Pon un bichito en cada fila, columna y corral. Los bichitos nunca se tocan, ni siquiera en las esquinas.</p></div>
+<div class="say g-tilt"><h3>Inclina</h3><p id="about-tilt">Inclina el tablero y cada bloque se desliza hasta chocar. Lleva a cada bichito a casa con las menos inclinaciones posibles.</p></div>
+<div class="say g-beams"><h3>Rayos de luz</h3><p id="about-beams">Gira los espejos para desviar láseres de colores y despierta a cada bichito dormido con su color.</p></div>
+<div class="say g-burrows"><h3>Madrigueras</h3><p id="about-burrows">Mueve bichitos entre madrigueras hasta que cada familia esté en casa. Arrastra al bichito de arriba a su familia o a una madriguera vacía, y usa bien tu única vuelta.</p></div>
+<div class="say g-huddles"><h3>Corrillos</h3><p id="about-huddles">Toca dos o más bichitos de un color, uno junto a otro, para reventarlos. Los demás caen y cierran los huecos. Gira el tablero y usa los bichitos de pintura hasta no dejar ni uno.</p></div>
+<div class="say g-peekaboo"><h3>Cucú</h3><p id="about-peekaboo">Los bichitos se asoman de uno en uno; la carta dice qué tocar. Más adelante el tablero gira o se voltea, o la carta queda boca abajo hasta el final.</p></div>
+</div>
+</div>
+<div class="stage">
+<figure class="shot g-camp pink"><img src="../img/es-camp.png" width="360" height="803" alt="Un tablero de Campamento de bichitos, con corrales de colores por llenar"></figure>
+<figure class="shot g-tilt mint"><img src="../img/es-tilt.png" width="360" height="803" alt="Un tablero de Inclina, con dos bichitos que llevar a casa"></figure>
+<figure class="shot g-beams sky"><img src="../img/es-beams.png" width="360" height="803" alt="Un tablero de Rayos de luz, con láseres que cruzan la cuadrícula"></figure>
+<figure class="shot g-burrows orange"><img src="../img/es-burrows.png" width="360" height="803" alt="Un tablero de Madrigueras, con familias de bichitos por ordenar"></figure>
+<figure class="shot g-huddles grape"><img src="../img/es-huddles.png" width="360" height="803" alt="Un tablero de Corrillos, lleno de bichitos de colores por reventar"></figure>
+<figure class="shot g-peekaboo sunshine"><img src="../img/es-peekaboo.png" width="360" height="803" alt="Un tablero de Cucú, con un bichito asomándose de su agujero"></figure>
+</div>
+</div>
+</fieldset>
 <div class="facts">
 <div class="fact"><strong>2.700 niveles</strong><span>450 por juego, en capítulos con nombre, de suaves a diabólicos.</span></div>
 <div class="fact"><strong>Un reto diario</strong><span>Uno nuevo cada día, de un juego distinto, con rachas y protectores.</span></div>
