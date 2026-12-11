@@ -169,6 +169,9 @@ header.top { background: var(--grape); border-bottom: 5px solid var(--grape-edge
 .pink { background: #FF5C8A; border-color: #D93368; color: #3D0517; }
 .mint { background: #2EE6B0; border-color: #13B386; color: #00382A; }
 .sky { background: #4D9CFF; border-color: #2A6FD6; color: #061A3D; }
+.orange { background: #FF8A1F; border-color: #C75200; color: #3B1600; }
+.grape { background: var(--grape); border-color: var(--grape-edge); color: var(--on-grape); }
+.sunshine { background: var(--sun); border-color: var(--sun-edge); color: var(--sun-ink); }
 .facts { margin: 14px 0 0; }
 .fact {
   background: var(--card);
