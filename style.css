@@ -119,26 +119,14 @@ header.top { background: var(--grape); border-bottom: 5px solid var(--grape-edge
 .pitch h1 { color: var(--on-grape); font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
 .pitch .lead { color: var(--on-grape-soft); font-size: 17px; margin: 0 auto 18px; max-width: 34em; }
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: center; margin: 0; }
-.store {
-  background: var(--sun);
-  color: var(--sun-ink);
-  border-bottom: 5px solid var(--sun-edge);
-  border-radius: 16px;
-  padding: 10px 16px;
-  font-weight: 600;
-  font-size: 15px;
-  text-decoration: none;
-}
 /* Apple's official badge, unchanged; its clear space is a quarter of its height. */
 .badge { display: inline-block; line-height: 0; border-radius: 9px; }
 .badge img { height: 48px; width: auto; }
-/* A store that isn't out yet: there, but quieter than the real link. */
-.store.soon {
-  background: transparent;
-  color: var(--on-grape-soft);
-  border: 2px solid var(--on-grape-soft);
-  padding: 8px 14px;
-}
+/* Google's official badge, unchanged. Its file keeps clear space around the
+   badge (41 of 250 pixels in English, 29 in Spanish and French), which the
+   margins take back, so the badge itself is as tall as Apple's. */
+.badge.play img { height: 72px; margin: -12px; }
+:lang(es) .badge.play img, :lang(fr) .badge.play img { height: 62px; margin: -7px 0; }
 .glim { width: 220px; margin: 8px auto 0; position: relative; animation: bob 4s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translateY(-8px); } }
 @media (prefers-reduced-motion: reduce) { .glim { animation: none; } }
