@@ -13,6 +13,7 @@
 ./fr/index.html
 ./fr/privacy.html
 ./fr/support.html
+./img/MaterialIcons-LICENSE.txt
 ./img/app-store-en.svg
 ./img/app-store-es.svg
 ./img/app-store-fr.svg
@@ -28,6 +29,7 @@
 ./img/es-huddles.png
 ./img/es-peekaboo.png
 ./img/es-tilt.png
+./img/facebook.svg
 ./img/fr-beams.png
 ./img/fr-burrows.png
 ./img/fr-camp.png
@@ -42,5 +44,6 @@
 ./img/og-en.png
 ./img/og-es.png
 ./img/og-fr.png
+./img/tiktok.svg
 ./index.html
 ./style.css

@@ -302,6 +302,24 @@ main.text section {
   margin: 14px 0;
 }
 main.text .lead { font-size: 18px; }
+
+/* The bio link page (get/): what a computer, or an app that keeps the
+   visitor from leaving, shows instead of the store. */
+main.get {
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+main.get .get-icon { width: 96px; height: 96px; border-radius: 26px; border: 3px solid #8B66F5; }
+main.get h1 { font-size: 36px; margin: 0; }
+main.get p { margin: 0; }
 .updated, .langs { color: var(--muted); font-size: 14px; }
 
 footer {
@@ -316,4 +334,28 @@ footer {
   font-size: 14px;
 }
 footer p { margin: 0; }
+/* A row of its own, so the marks don't shift the text's baseline. */
+.follow { display: flex; align-items: center; gap: 4px; }
+.follow a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+/* The account's mark, in the link's own color in both color schemes. */
+.follow a::before {
+  content: "";
+  width: 1.15em;
+  height: 1.15em;
+  background: currentColor;
+  -webkit-mask: center / contain no-repeat;
+  mask: center / contain no-repeat;
+}
+.follow .tiktok::before {
+  -webkit-mask-image: url(img/tiktok.svg);
+  mask-image: url(img/tiktok.svg);
+}
+.follow .facebook::before {
+  -webkit-mask-image: url(img/facebook.svg);
+  mask-image: url(img/facebook.svg);
+}
 main.text + footer { max-width: 720px; }
