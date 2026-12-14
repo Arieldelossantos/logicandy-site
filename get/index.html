@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Logicandy</title>
+<meta name="description" content="Logicandy for iPhone and Android.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6D3DF0">
+<link rel="icon" type="image/png" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Logicandy">
+<meta property="og:description" content="Tough puzzles. No guessing.">
+<meta property="og:url" content="https://logicandy.com/get/">
+<meta property="og:image" content="https://logicandy.com/img/og-en.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="get">
+<img class="get-icon" src="../img/icon.png" width="96" height="96" alt="">
+<h1>Logicandy</h1>
+<p>Puzzle games for iPhone &amp; Android</p>
+<p class="stores"><a id="apple" class="badge" href="https://apps.apple.com/app/apple-store/id6835142114?pt=118664414&amp;ct=site&amp;mt=8"><img src="../img/app-store-en.svg" width="120" height="40" alt="Download on the App Store"></a><a id="play" class="badge play" href="https://play.google.com/store/apps/details?id=com.araladls.logicandy&amp;utm_source=site&amp;utm_medium=social&amp;utm_campaign=bio&amp;referrer=utm_source%3Dsite%26utm_medium%3Dsocial%26utm_campaign%3Dbio"><img src="../img/google-play-en.png" width="646" height="250" alt="Get it on Google Play"></a></p>
+<p><a href="../">Visit logicandy.com</a></p>
+</main>
+<script>
+(function () {
+  // Where the visitor came from: one of these words, or the site itself
+  // (also when the address names more than one).
+  var sources = ['tiktok', 'facebook', 'instagram', 'youtube'];
+  var named = new URLSearchParams(location.search).getAll('from');
+  var source = named.length === 1 && sources.indexOf(named[0]) >= 0 ? named[0] : 'site';
+  var apple = 'https://apps.apple.com/app/apple-store/id6835142114?pt=118664414&ct=' + source + '&mt=8';
+  var tags = 'utm_source=' + source + '&utm_medium=social&utm_campaign=bio';
+  var play = 'https://play.google.com/store/apps/details?id=com.araladls.logicandy&' + tags +
+      '&referrer=' + encodeURIComponent(tags);
+  // Tag the badges first: an in-app browser that blocks the jump below
+  // leaves this page showing, and its badges must still count the visit.
+  document.getElementById('apple').href = apple;
+  document.getElementById('play').href = play;
+  var ua = navigator.userAgent;
+  // iPadOS Safari calls itself a Mac; a touch screen gives it away.
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+    location.replace(apple);
+  } else if (/Android/.test(ua)) {
+    location.replace(play);
+  }
+})();
+</script>
+</body>
+</html>
