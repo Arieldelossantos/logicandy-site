@@ -26,9 +26,10 @@
 </main>
 <script>
 (function () {
-  // Where the visitor came from: one of these words, or the site itself
-  // (also when the address names more than one).
-  var sources = ['tiktok', 'facebook', 'instagram', 'youtube'];
+  // Where the visitor came from: one of these words (`share` is a friend's
+  // link from the app's Share button), or the site itself (also when the
+  // address names more than one).
+  var sources = ['tiktok', 'facebook', 'instagram', 'youtube', 'share'];
   var named = new URLSearchParams(location.search).getAll('from');
   var source = named.length === 1 && sources.indexOf(named[0]) >= 0 ? named[0] : 'site';
   var apple = 'https://apps.apple.com/app/apple-store/id6835142114?pt=118664414&ct=' + source + '&mt=8';
